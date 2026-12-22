@@ -146,11 +146,11 @@ Disk space: about **5 GB** with CUDA PyTorch, or about **1.5 GB** with CPU-only 
 ### 1 · Clone
 
 ```bash
-git clone https://github.com/vedantharne24-bot/Stenography.git
-cd Stenography
+git clone https://github.com/vedantharne24-bot/stegolab.git
+cd stegolab
 ```
 
-On Windows, clone to a short path such as `C:\Stenography`. PyTorch has deeply nested files that
+On Windows, clone to a short path such as `C:\stegolab`. PyTorch has deeply nested files that
 can exceed Windows' 260-character path limit.
 
 ### 2 · Set up (once)
@@ -333,7 +333,7 @@ Long operations stream progress as NDJSON, so the operation log in the UI shows 
 happens on the server.
 
 ```
-Stenography/
+stegolab/
 ├── backend/
 │   ├── app/
 │   │   ├── api/            routes + dependencies (auth, RBAC)
@@ -410,7 +410,7 @@ cd frontend && npm run typecheck && npm run build
 | Problem | Fix |
 |---|---|
 | `Python 3.11+ is required` | Install Python 3.12 and tick *Add python.exe to PATH*, then open a new terminal |
-| pip fails with *path too long* (Windows) | Clone to a short path such as `C:\Stenography`, or [enable long paths](https://pip.pypa.io/warnings/enable-long-paths) |
+| pip fails with *path too long* (Windows) | Clone to a short path such as `C:\stegolab`, or [enable long paths](https://pip.pypa.io/warnings/enable-long-paths) |
 | `running scripts is disabled on this system` | Use the exact command shown, which includes `-ExecutionPolicy Bypass` |
 | Header shows **CPU** although you have a GPU | Re-run setup with an up-to-date NVIDIA driver installed (`nvidia-smi` must work). CPU inference is fully supported, just slower |
 | Port 8000 or 5173 is busy | Stop the other program, or start manually: `uvicorn app.main:app --port 8001` and `VITE_API_PROXY=http://127.0.0.1:8001 npm run dev` |
